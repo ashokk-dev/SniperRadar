@@ -1,0 +1,6 @@
+{
+  "name": "SniperRadar",
+  "description": "Real-time global freelance and contract lead radar with direct contact extraction and 1-click AI pitch generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
